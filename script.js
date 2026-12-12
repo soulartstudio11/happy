@@ -2,7 +2,7 @@
    PASSWORD
 ===================================================== */
 
-const PASSWORD = "Gddtdbesdbsdhdbdjduf";
+const PASSWORD = "richumonus";
 
 const music =
     document.getElementById("music");
